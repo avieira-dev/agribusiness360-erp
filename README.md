@@ -18,25 +18,26 @@
 
 ---
 
-## Overview
-
-**Agribusiness360 ERP** is a portfolio-driven enterprise resource planning system oriented to the agricultural domain. It focuses on domain modeling, fullstack architecture, and software engineering best practices applied to an agribusiness context.
-
-The system is designed to be modular and extensible, allowing gradual expansion of features as the project evolves. It also serves as a learning environment for concepts of software architecture, persistence, and code organization.
-
-> [!NOTE]  
-> Designed as a learning tool and a foundation for future expansion.
-
----
-
 ## Table of Contents
 
+- [Overview](#overview)
 - [MVP Scope](#mvp-scope)
 - [Technical Stack](#technical-stack)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
 - [Author](#author)
 - [License](#license)
+
+---
+
+## Overview
+
+**Agribusiness360 ERP** is a portfolio-driven enterprise resource planning system oriented to the agricultural domain. It focuses on domain modeling, fullstack architecture, and software engineering best practices applied to an agribusiness context.
+
+The system is designed to be modular and extensible, allowing gradual expansion of features as the project evolves. It also serves as a learning environment for concepts of software architecture, persistence, and code organization.
+
+> [!NOTE]
+> Designed as a learning tool and a foundation for future expansion.
 
 ---
 
@@ -114,7 +115,7 @@ agribusiness360-erp/
 
 Create `application.properties` in `backend/src/main/resources/`:
 
-> [!IMPORTANT]  
+> [!IMPORTANT]
 > Do not commit this file. Ensure `application.properties` is listed in `.gitignore`.
 > The database `db_agribusiness` must exist before running the application, and MySQL must be running locally.
 
@@ -175,7 +176,7 @@ npm run dev
 
 The application will be available at `http://localhost:5173`.
 
-> [!TIP]  
+> [!TIP]
 > Run `npm audit` periodically to check for known vulnerabilities in your packages. Use `npm audit fix` to resolve issues automatically.
 
 ---
